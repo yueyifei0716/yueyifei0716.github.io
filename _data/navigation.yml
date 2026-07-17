@@ -1,10 +1,12 @@
-# main links links
 main:
-  - title: "About"
+  - title: "Home"
     url: /
 
-  - title: "Publications"
+  - title: "Work"
+    url: /#work
+
+  - title: "Research"
     url: /publications/
 
-  - title: "CV"
-    url: /files/resume.pdf
+  - title: "Résumé"
+    url: /cv/

@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Yifei (Vincent) Yue"
 title_separator          : "-"
 name                     : &name "Yifei (Vincent) Yue"
-description              : &description "Full-stack AI engineer and investment researcher working on agentic systems and quantitative research."
+description              : &description "Full-stack AI engineer and investment researcher building agentic products, research infrastructure, and evidence-first decision systems."
 url                      : https://yueyifei0716.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "yueyifei0716/yueyifei0716.github.io"
@@ -62,7 +62,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Open Graph/Twitter default site image
+og_image                 : "og.png"
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
@@ -84,7 +84,7 @@ analytics:
 author:
   name             : "Yifei (Vincent) Yue"
   avatar           : "profile.png"
-  bio              : "Full-stack AI engineer and investment researcher building agentic systems and quantitative research infrastructure."
+  bio              : "Full-stack AI engineer and investment researcher building agentic products and evidence-first research systems."
   location         :
   employer         :
   pubmed           :
