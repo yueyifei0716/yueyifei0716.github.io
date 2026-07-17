@@ -12,14 +12,14 @@ I am a full-stack AI engineer and investment researcher. I like problems that si
 
 Most recently, I conceived and shipped [N0S](https://n0s.ai/), an AI-native public-equity research platform. I designed the product from the research workflow outward, turning regulatory filings, financials, news, market events, and expert commentary into source-backed research agents, valuation and risk workflows, and a shared review environment. I owned the architecture and full-stack delivery from React and FastAPI through PostgreSQL and Google Cloud.
 
-Previously, as a founding engineer at Cyber Partner AI, I built the software stack behind embodied AI products: character-consistent dialogue, custom knowledge retrieval, long-term memory, real-time audio, safety moderation, and microcontroller-based motion control. Alongside product work, I continue to study quantitative research infrastructure, especially point-in-time financial data, leakage control, robust factor evaluation, and realistic execution modeling.
+Previously, as a founding engineer at Cyber Partner AI (上海魂伴科技有限责任公司), I built the software stack behind embodied AI products: character-consistent dialogue, custom knowledge retrieval, long-term memory, real-time audio, safety moderation, and microcontroller-based motion control. Alongside product work, I continue to study quantitative research infrastructure, especially point-in-time financial data, leakage control, robust factor evaluation, and realistic execution modeling.
 
 Selected work
 ======
 
 - **[N0S](https://n0s.ai/)** — AI-native investment research platform built from zero to production, with long-running agents, source provenance, targeted reruns, team review, and auditable evidence links.
 - **A-share research and execution system** — immutable point-in-time warehouse, statistically gated factor research, and order-level simulation covering costs, price limits, market impact, partial fills, and deployment risk gates.
-- **Cyber Partner AI** — embodied AI stack deployed from dialogue services to a two-meter humanoid robot.
+- **Cyber Partner AI (上海魂伴科技有限责任公司)** — embodied AI stack deployed from dialogue services to a two-meter humanoid robot.
 - **Cross-domain medical image research** — first-author work on robust mitochondria segmentation under electron-microscopy domain shift.
 
 Selected professional experience
@@ -28,7 +28,7 @@ Selected professional experience
 | Role | Organization | Period |
 | --- | --- | --- |
 | Founding Full-Stack Engineer & Investment Researcher | [N0S.Tech](https://n0s.ai/) | Sep. 2025 – Apr. 2026 |
-| Founding Engineer | Cyber Partner AI Inc. | Apr. 2024 – Jun. 2025 |
+| Founding Engineer | Cyber Partner AI (上海魂伴科技有限责任公司) | Apr. 2024 – Jun. 2025 |
 | AI Algorithm Intern | Hangzhou Hikvision Digital Technology Co., Ltd. | Jun. 2023 – Aug. 2023 |
 | Research Intern | NVIDIA Joint-Lab on Mixed Reality, NVIDIA Technology Centre | Jun. 2021 – Oct. 2021 |
 | Data Mining Intern | UNNC-NFTZ Blockchain Laboratory | May. 2020 – Aug. 2020 |
