@@ -8,41 +8,45 @@ redirect_from:
   - /about.html
 ---
 
-I am currently a Full Stack Engineer at Cyber Partner AI, where I focus on integrating generative AI with hardware operating systems and mechanical controls to bring AI characters to life. Prior to this role, I completed my Honours degree at the [University of Sydney (USYD)](https://www.sydney.edu.au/), within the School of Computer Science, Faculty of Engineering. I also hold a Bachelor's degree from the [University of New South Wales (UNSW)](https://www.unsw.edu.au/), Faculty of Engineering, during which I had the opportunity to study as an exchange student at the [National University of Singapore (NUS)](https://www.nus.edu.sg/), School of Computing. Before transferring to UNSW, I completed 3 years of undergraduate study at the [University of Nottingham (UoN)](https://www.nottingham.ac.uk/), Department of Computer Science.
+I am a full-stack AI engineer and investment researcher. I like problems that sit between software, research, and decision-making: the system must work in production, but its evidence and failure modes must also remain inspectable.
 
-Education & Experience
+Most recently, I conceived and shipped [N0S](https://n0s.ai/), an AI-native public-equity research platform. I designed the product from the research workflow outward, turning regulatory filings, financials, news, market events, and expert commentary into source-backed research agents, valuation and risk workflows, and a shared review environment. I owned the architecture and full-stack delivery from React and FastAPI through PostgreSQL and Google Cloud.
+
+Previously, as a founding engineer at Cyber Partner AI, I built the software stack behind embodied AI products: character-consistent dialogue, custom knowledge retrieval, long-term memory, real-time audio, safety moderation, and microcontroller-based motion control. Alongside product work, I continue to study quantitative research infrastructure, especially point-in-time financial data, leakage control, robust factor evaluation, and realistic execution modeling.
+
+Selected work
 ======
 
+- **[N0S](https://n0s.ai/)** — AI-native investment research platform built from zero to production, with long-running agents, source provenance, targeted reruns, team review, and auditable evidence links.
+- **A-share research and execution system** — immutable point-in-time warehouse, statistically gated factor research, and order-level simulation covering costs, price limits, market impact, partial fills, and deployment risk gates.
+- **Cyber Partner AI** — embodied AI stack deployed from dialogue services to a two-meter humanoid robot.
+- **Cross-domain medical image research** — first-author work on robust mitochondria segmentation under electron-microscopy domain shift.
+
+Selected professional experience
+======
+
+| Role | Organization | Period |
+| --- | --- | --- |
+| Founding Full-Stack Engineer & Investment Researcher | [N0S.Tech](https://n0s.ai/) | Sep. 2025 – Apr. 2026 |
+| Founding Engineer | Cyber Partner AI Inc. | Apr. 2024 – Jun. 2025 |
+| AI Algorithm Intern | Hangzhou Hikvision Digital Technology Co., Ltd. | Jun. 2023 – Aug. 2023 |
+| Research Intern | NVIDIA Joint-Lab on Mixed Reality, NVIDIA Technology Centre | Jun. 2021 – Oct. 2021 |
+| Data Mining Intern | UNNC-NFTZ Blockchain Laboratory | May. 2020 – Aug. 2020 |
+
 Education
-------
+======
 
 | Institution | Period |
 | --- | --- |
-| BSc in Computer Science (Hons), University of Sydney | Jul. 2023 - Jun. 2024 |
-| BSc in Computer Science, University of New South Wales | Sep. 2021 – May. 2023 |
+| BSc in Computer Science (Honours), University of Sydney — WAM 87, Honours Class I | Jul. 2023 – Jun. 2024 |
+| BSc in Computer Science, University of New South Wales — WAM 85.3, Dean's Honours List | Sep. 2021 – May. 2023 |
 | Exchange, National University of Singapore | Jan. 2023 – May. 2023 |
-| BSc in Computer Science (Hons), University of Nottingham | Sep. 2018 – Jun. 2021 |
+| BSc in Computer Science (Honours), University of Nottingham Ningbo China | Sep. 2018 – Jun. 2021 |
 
-Professional Experience
-------
-
-| Position | Organization | Period |
-| --- | --- | --- |
-| Full Stack Engineer | Cyber Partner AI Inc. | Apr. 2024 – present |
-| AI Algorithm Intern | Hangzhou Hikvision Digital Technology Co., Ltd. | Jun. 2023 – Aug. 2023 |
-| Research Assistant | Stanford University | Jun. 2023 – Aug. 2023 |
-| Front End Developer Intern | Hangzhou Hikvision Digital Technology Co., Ltd. | Jun. 2023 – Aug. 2023 |
-| Research Intern | NVIDIA Joint-Lab on Mixed Reality, NVIDIA Technology Centre | Jun. 2021 – Oct. 2021 |
-| Visual Development Leader | The Robot Team of the University of Nottingham | Sep. 2019 – Jun. 2021 |
-| Data Mining Intern | UNNC-NFTZ Blockchain Laboratory | May. 2020 – Aug. 2020 |
-| Audit Intern | BDO China-SHU LUN PAN Certified Public Accountants LLP, Ningbo Branch | Jun. 2019 - Jul. 2019 |
-
-Research Interests
+Research
 ======
 
-I am passionate about bringing embodied AI to life through character roleplay and personality development. My research interests primarily focus on large language models, particularly in areas such as long-term memory mechanisms, topic modeling, and character personality embedding. I have also conducted research in unsupervised domain adaptation and medical image processing. My enthusiasm stems from the vision of creating more engaging and personalized AI interactions, while ensuring these technologies can be effectively applied across different domains and real-world applications.
+- [Content-Aware Residual Asymmetric Convolution Network for Adaptive Mitochondria Segmentation](https://link.springer.com/chapter/10.1007/978-981-95-4100-3_25), first author, ICONIP 2025.
+- [Utilizing Social Media Attributes for Enhanced Keyword Detection: An IDF-LDA Model Applied to Sina Weibo](https://arxiv.org/abs/2306.07978), presented at the Sigma Xi Student Research Showcase.
 
-Contact
-======
-
-- Email: vincent{lastname}{firstname}@gmail.com
+[Download my current CV](/files/resume.pdf) or contact me at [vincentyueyifei@gmail.com](mailto:vincentyueyifei@gmail.com).
