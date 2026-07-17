@@ -1,16 +1,10 @@
 # main links links
 main:
-  # - title: "Publications"
-  #   url: /publications/
+  - title: "About"
+    url: /
 
-  # - title: "Others"
-  #   url: /teaching/
-
-  # - title: "Portfolio"
-  #   url: /portfolio/
-
-  - title: "Others"
-    url: /others/
+  - title: "Publications"
+    url: /publications/
 
   - title: "CV"
     url: /files/resume.pdf
