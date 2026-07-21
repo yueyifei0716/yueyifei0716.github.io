@@ -2,14 +2,14 @@
 layout: portfolio
 permalink: /
 title: "Yifei Yue — AI systems and quantitative research"
-description: "Full-stack AI engineer and investment researcher building agentic products, research infrastructure, and evidence-first decision systems."
+description: "Founding engineer building agentic products, research infrastructure, and evidence-first decision systems."
 ---
 
 <main id="main-content">
   <header class="hero section-shell">
     <div class="hero-grid">
       <div class="hero-copy" data-reveal>
-        <p class="eyebrow">岳逸飞 · Full-stack AI engineer · Investment researcher</p>
+        <p class="eyebrow">岳逸飞 · Founding engineer · Agentic AI systems</p>
         <h1>I build AI systems that make research <span>executable.</span></h1>
         <p class="hero-lede">
           I turn ambiguous research workflows into products people can inspect, trust, and use—from agentic investment research to personal knowledge and training systems.
@@ -162,7 +162,7 @@ description: "Full-stack AI engineer and investment researcher building agentic 
       <article class="timeline-item" data-reveal>
         <p class="timeline-date">2025–2026</p>
         <div>
-          <h3>Founding Full-Stack Engineer &amp; Investment Researcher</h3>
+          <h3>Founding Engineer</h3>
           <p class="timeline-company">N0S</p>
           <p>Defined the platform from the investment workflow, designed its architecture, built the product end to end, and used it as an analyst to keep the system grounded in real research decisions.</p>
         </div>

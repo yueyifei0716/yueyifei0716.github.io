@@ -32,4 +32,4 @@ redirect_from:
 
 <h2>What stays consistent</h2>
 
-<p>Both directions present the same core profile: a founding full-stack engineer who can define a research workflow, build the platform behind it, and use the product closely enough to understand whether its output is actually useful.</p>
+<p>Both directions present the same core profile: a founding engineer who can define a research workflow, build the platform behind it, and use the product closely enough to understand whether its output is actually useful.</p>
